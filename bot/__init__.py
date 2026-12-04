@@ -1,0 +1,1 @@
+"""Anime Welcome Bot package."""
